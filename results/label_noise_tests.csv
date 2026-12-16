@@ -1,0 +1,3 @@
+chain,compare,memorised_A,memorised_B,only_A_memorises,only_B_memorises,p_value
+seed 0,gen0_noise20 -> noise20_a09_T2_gen3,92.9347813129425,62.3641312122345,226,1,2.1142475058918302e-66
+seed 1,gen0_noise20_r1 -> noise20_a09_T2_r1_gen3,91.576087474823,58.96739363670349,241,1,6.876656300484035e-71

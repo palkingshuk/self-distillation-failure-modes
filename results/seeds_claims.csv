@@ -1,0 +1,15 @@
+claim,split,n_seeds,mean,std,per_seed,t_test_p,verdict
+Label smoothing decays: ls Gen-3 minus gen0_ls,clean,3,-0.8176604906717936,0.42311872118486177,"[-1.25, -0.79, -0.41]",0.07884758025721209,"same direction, not significant"
+Label smoothing decays: ls Gen-3 minus gen0_ls,noise,3,-3.170709808667501,0.8357815990335606,"[-4.09, -2.97, -2.45]",0.022385908143797862,"FIRM (all seeds agree, p<0.05)"
+Scratch teacher prefers low T: T=2 minus T=10 at Gen-1,clean,3,1.6262392203013103,0.4260346019833802,"[1.17, 2.02, 1.69]",0.0221207729415848,"FIRM (all seeds agree, p<0.05)"
+Scratch teacher prefers low T: T=2 minus T=10 at Gen-1,noise,3,2.4438987175623574,0.9521187224560737,"[1.91, 1.88, 3.54]",0.04705141347641745,"FIRM (all seeds agree, p<0.05)"
+Pretrained fade T=10: Gen-3 minus Gen-1 (all images),clean,3,-0.9175976117451986,0.29397140655336496,"[-0.79, -0.71, -1.25]",0.03255119360219119,"FIRM (all seeds agree, p<0.05)"
+Pretrained fade T=10: Gen-3 minus Gen-1 (all images),noise,3,-2.4802406628926597,1.1537770635971958,"[-2.04, -1.61, -3.79]",0.06516180975627338,"same direction, not significant"
+Pretrained fade T=4: Gen-3 minus Gen-1 (all images),clean,3,-0.6450434525807699,0.12290072846826865,"[-0.76, -0.65, -0.52]",0.011885376560467597,"FIRM (all seeds agree, p<0.05)"
+Pretrained fade T=4: Gen-3 minus Gen-1 (all images),noise,3,-1.8715341885884602,1.7999570549072725,"[-3.71, -0.11, -1.8]",0.21351176063194616,"same direction, not significant"
+ImageNet-only fade T=10: Gen-3 minus Gen-1,clean,3,-3.2124837239583335,0.437153320810581,"[-2.78, -3.19, -3.66]",0.006115978593498863,"FIRM (all seeds agree, p<0.05)"
+ImageNet-only fade T=10: Gen-3 minus Gen-1,noise,3,-4.2798201243082685,1.1295568544813206,"[-3.54, -5.58, -3.72]",0.022440410660373958,"FIRM (all seeds agree, p<0.05)"
+ImageNet-only fade T=4: Gen-3 minus Gen-1,clean,3,-4.181448618570964,1.5599865576694687,"[-5.7, -2.58, -4.27]",0.04339681089696824,"FIRM (all seeds agree, p<0.05)"
+ImageNet-only fade T=4: Gen-3 minus Gen-1,noise,3,-4.893030722935994,4.034723948459398,"[-9.04, -0.98, -4.65]",0.1704870394775146,"same direction, not significant"
+First copy loss T=10: Gen-1 minus pretrained teacher,clean,3,-7.931317885716756,0.4728649267399648,"[-8.45, -7.82, -7.52]",0.0011827452590387007,"FIRM (all seeds agree, p<0.05)"
+First copy loss T=10: Gen-1 minus pretrained teacher,noise,3,0.3270665804545085,5.371176044122328,"[5.61, -5.12, 0.49]",0.9256282495393344,NOT CONSISTENT (seeds disagree)
